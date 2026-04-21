@@ -1,0 +1,1001 @@
+student_id,name,department,event_id,event_name,date,registration_time
+623,Joseph Faulkner,CS,E02,Workshop,2026-04-10,00:35:29
+790,Robert Brown,Civil,E02,Workshop,2026-04-16,03:33:14
+379,Erika Walsh,CS,E02,Workshop,2026-04-17,06:00:52
+564,Carla Evans,ECE,E05,Coding Contest,2026-04-13,05:03:04
+822,Sandra Cabrera,CS,E03,Seminar,2026-04-17,13:49:47
+698,Luis Jenkins,CS,E02,Workshop,2026-04-11,16:29:43
+389,Anthony Hernandez,IT,E04,Tech Talk,2026-04-17,14:47:38
+269,Natalie Copeland,Civil,E04,Tech Talk,2026-04-18,19:59:34
+759,Ryan Martin,CS,E05,Coding Contest,2026-04-15,17:33:36
+872,Bridget Rodriguez,CS,E04,Tech Talk,2026-04-17,02:44:01
+711,Susan Rollins,CS,E02,Workshop,2026-04-14,19:52:04
+470,Nicole Gay,IT,E01,Hackathon,2026-04-11,23:06:14
+215,Scott Elliott,ME,E03,Seminar,2026-04-10,15:52:30
+606,Nathan Mitchell,CS,E02,Workshop,2026-04-10,08:18:11
+229,Jordan Ferrell,ME,E01,Hackathon,2026-04-16,23:55:03
+789,Jessica Cox,CS,E02,Workshop,2026-04-19,07:08:48
+840,Pam Barrera,ME,E04,Tech Talk,2026-04-19,11:58:54
+218,Haley Newton,IT,E01,Hackathon,2026-04-14,17:50:40
+654,Grace Flores,ME,E01,Hackathon,2026-04-19,22:04:14
+983,Olivia Romero,Civil,E01,Hackathon,2026-04-15,04:25:10
+708,Dr. William Padilla,Civil,E05,Coding Contest,2026-04-18,14:32:51
+881,Jennifer James,,E01,Hackathon,2026-04-12,10:16:45
+671,Edward Lopez,ME,E03,Seminar,2026-04-10,18:54:30
+879,Marie Anderson,CS,E04,Tech Talk,2026-04-17,07:44:18
+690,James Santos,ME,E04,Tech Talk,2026-04-14,16:32:26
+800,Gregg Delacruz,ECE,E03,Seminar,2026-04-14,20:17:46
+752,Ashley Silva,IT,E04,Tech Talk,2026-04-16,19:19:25
+894,Michael Lawson,Civil,E02,Workshop,2026-04-17,08:45:52
+466,Michael Morales,CS,E05,Coding Contest,2026-04-11,08:21:33
+861,Autumn Brown,IT,E01,Hackathon,2026-04-17,05:13:56
+901,Crystal Williams,ECE,E05,Coding Contest,2026-04-12,11:41:13
+449,Matthew Wright,CS,E05,Coding Contest,2026-04-14,08:56:42
+223,Tracy Reynolds,CS,E01,Hackathon,2026-04-14,05:40:05
+656,Mr. Mark Mcdonald MD,,E05,Coding Contest,2026-04-10,07:43:40
+123,Ryan Scott,ME,E02,Workshop,2026-04-11,07:26:49
+400,Julie Dennis,ECE,E02,Workshop,2026-04-14,09:41:49
+505,David Perkins,ME,E03,Seminar,2026-04-14,20:42:51
+556,Erin Davis,IT,E03,Seminar,2026-04-13,14:43:40
+369,Edward Conley,ME,E02,Workshop,2026-04-18,20:02:40
+985,Michelle Smith,CS,E03,Seminar,2026-04-19,01:46:07
+400,Michael Mcdonald,IT,E04,Tech Talk,2026-04-12,17:53:47
+840,Cynthia Mays,IT,E02,Workshop,2026-04-17,12:06:14
+264,Diana Burke,ECE,E04,Tech Talk,2026-04-15,12:14:54
+395,Misty Hansen,CS,E05,Coding Contest,2026-04-12,22:26:45
+419,Crystal Hicks,Civil,E02,Workshop,2026-04-14,04:38:13
+346,Renee Barry,IT,E04,Tech Talk,2026-04-15,12:18:04
+724,Lauren Blake,ME,E03,Seminar,2026-04-10,17:18:10
+921,Darrell Kaufman,ECE,E01,Hackathon,2026-04-11,00:01:30
+541,Frances Murphy,ME,E01,Hackathon,2026-04-16,15:59:14
+347,Jason Maddox,ME,E03,Seminar,2026-04-15,06:59:59
+608,Trevor Jones,Civil,E03,Seminar,2026-04-10,19:52:50
+281,Don Harris,ME,E02,Workshop,2026-04-12,14:03:02
+245,Kimberly Goodwin,Civil,E05,Coding Contest,2026-04-19,23:26:03
+773,Kevin Osborn,IT,E02,Workshop,2026-04-15,06:07:06
+456,Helen Dean,ME,E05,Coding Contest,2026-04-19,03:39:16
+791,Benjamin Brown,IT,E04,Tech Talk,2026-04-19,10:47:05
+387,Sarah Marquez,,E02,Workshop,2026-04-18,15:06:07
+193,Frank Bruce,ECE,E03,Seminar,2026-04-16,01:02:52
+819,Kyle Moody,ME,E04,Tech Talk,2026-04-14,16:56:34
+362,Derrick Blackburn,ECE,E02,Workshop,2026-04-15,19:09:35
+520,Stefanie Roberts,IT,E02,Workshop,2026-04-17,23:46:42
+459,Jennifer Lynch,ME,E04,Tech Talk,2026-04-10,23:22:11
+177,Erica Chan,ECE,E03,Seminar,2026-04-14,11:39:12
+312,Matthew Hughes,Civil,E03,Seminar,2026-04-14,09:50:23
+592,Veronica Jensen,IT,E01,Hackathon,2026-04-16,02:55:11
+189,Amber Lewis,ME,E05,Coding Contest,2026-04-18,20:49:48
+890,Reginald Ingram,Civil,E01,Hackathon,2026-04-17,21:01:53
+778,Calvin Petersen,ME,E04,Tech Talk,2026-04-12,13:18:45
+836,Daniel Ruiz,ECE,E01,Hackathon,2026-04-12,21:30:07
+681,Angelica Wells,CS,E05,Coding Contest,2026-04-11,03:49:42
+485,Cindy Harris,ME,E04,Tech Talk,2026-04-19,15:40:21
+813,Katherine Williams,CS,E05,Coding Contest,2026-04-18,15:30:10
+664,Douglas Gonzalez,IT,E04,Tech Talk,2026-04-15,17:59:26
+901,Mark Lee,ECE,E01,Hackathon,2026-04-12,03:17:38
+777,Ricardo Parker,CS,E04,Tech Talk,2026-04-19,22:17:18
+567,Kristi Brown,ECE,E03,Seminar,2026-04-10,11:09:48
+762,Daniel Sanchez DDS,CS,E01,Hackathon,2026-04-19,16:02:48
+226,Kyle Bowers,ME,E03,Seminar,2026-04-14,21:01:05
+824,Carla Bryan,ECE,E01,Hackathon,2026-04-11,09:08:20
+545,Briana Ramirez,IT,E05,Coding Contest,2026-04-12,23:19:37
+493,John Bailey,ECE,E04,Tech Talk,2026-04-16,15:36:14
+428,Erin Cohen,Civil,E05,Coding Contest,2026-04-18,18:53:16
+760,Ashley Johns,CS,E01,Hackathon,2026-04-18,00:46:06
+650,Crystal Marquez,CS,E04,Tech Talk,2026-04-14,12:54:57
+398,Angelica Chavez,Civil,E05,Coding Contest,2026-04-13,11:30:39
+286,Debra Johnson,Civil,E04,Tech Talk,2026-04-19,05:50:58
+552,Willie Russell,ECE,E01,Hackathon,2026-04-16,12:10:49
+425,Jerry Garcia,ECE,E03,Seminar,2026-04-11,08:48:12
+787,Marilyn Mcguire,ME,E01,Hackathon,2026-04-12,09:40:47
+203,Erin Harmon,CS,E01,Hackathon,2026-04-16,10:30:34
+502,Richard Adams DDS,CS,E02,Workshop,2026-04-12,13:18:49
+102,Tammy Harris DDS,Civil,E05,Coding Contest,2026-04-14,23:27:34
+450,Randy Holland,IT,E01,Hackathon,2026-04-18,02:56:09
+791,Brandy Kim,IT,E02,Workshop,2026-04-14,05:05:03
+154,Sandra Carrillo,ECE,E03,Seminar,2026-04-18,20:39:58
+443,Roger Pena,ME,E02,Workshop,2026-04-14,08:27:48
+636,Andrew Thompson,IT,E02,Workshop,2026-04-12,04:32:50
+944,Andre Garcia,ME,E02,Workshop,2026-04-17,04:26:00
+671,Justin Farley,Civil,E01,Hackathon,2026-04-17,06:01:11
+604,Michael Mendez,ME,E05,Coding Contest,2026-04-17,20:00:26
+624,Richard Aguilar,IT,E02,Workshop,2026-04-12,14:33:43
+313,Tamara Mccullough,ME,E03,Seminar,2026-04-11,18:33:37
+936,Jennifer King,ME,E05,Coding Contest,2026-04-15,08:28:19
+434,Michael Baldwin,Civil,E04,Tech Talk,2026-04-14,13:26:37
+941,Travis Arnold,ME,E01,Hackathon,2026-04-16,03:02:06
+505,Michelle Campbell,Civil,E01,Hackathon,2026-04-13,20:51:27
+291,Kristin Cohen,Civil,E01,Hackathon,2026-04-14,18:38:13
+953,Brian Lee,ME,E02,Workshop,2026-04-17,22:35:50
+466,Christina Barnett,Civil,E01,Hackathon,2026-04-14,15:18:38
+385,Larry Bennett,ME,E03,Seminar,2026-04-13,22:01:42
+296,Henry Harris,ME,E03,Seminar,2026-04-11,08:03:48
+559,Becky James,ECE,E01,Hackathon,2026-04-13,14:43:26
+266,Kimberly Harris,Civil,E03,Seminar,2026-04-19,07:05:46
+647,Daniel Moore,IT,E04,Tech Talk,2026-04-17,10:50:29
+304,Donna Ortiz,ME,E05,Coding Contest,2026-04-17,15:43:53
+723,Sharon Jackson,ME,E03,Seminar,2026-04-12,17:29:03
+394,Francis Owen,ECE,E04,Tech Talk,2026-04-13,10:45:35
+832,Tanya Norman,ECE,E05,Coding Contest,2026-04-16,13:18:24
+504,Jose Meadows,Civil,E04,Tech Talk,2026-04-13,08:52:45
+121,Jacqueline Crawford,IT,E05,Coding Contest,2026-04-11,20:29:04
+874,Rita Flores,ME,E03,Seminar,2026-04-13,10:20:24
+652,Julie Roberts,IT,E04,Tech Talk,2026-04-12,08:07:50
+330,Carol Henderson,IT,E01,Hackathon,2026-04-11,19:21:22
+205,Steven Blackburn,ECE,E05,Coding Contest,2026-04-13,09:38:47
+246,John Johnson,ECE,E02,Workshop,2026-04-13,23:00:53
+965,Robert Bowman,ECE,E03,Seminar,2026-04-14,08:36:07
+559,Joseph Stafford,Civil,E04,Tech Talk,2026-04-14,12:29:20
+507,James Richardson,ME,E01,Hackathon,2026-04-14,09:36:40
+263,Leah Jackson,Civil,E01,Hackathon,2026-04-13,11:17:39
+198,Kara Quinn,ECE,E04,Tech Talk,2026-04-15,21:27:08
+275,Cathy Jones,Civil,E02,Workshop,2026-04-10,22:43:55
+378,Brittany Moore,ME,E02,Workshop,2026-04-10,10:24:05
+100,Thomas Hardy,Civil,E01,Hackathon,2026-04-17,17:34:14
+980,Robert Lynch,ECE,E03,Seminar,2026-04-18,08:26:37
+214,Richard Wright,IT,E02,Workshop,2026-04-12,10:02:00
+760,Albert Miller,ECE,E05,Coding Contest,2026-04-12,21:01:36
+595,Mr. Brian White MD,ECE,E05,Coding Contest,2026-04-18,04:49:02
+775,Kimberly Barker,ECE,E05,Coding Contest,2026-04-11,01:40:03
+694,Robert Mccarty,CS,E02,Workshop,2026-04-16,16:59:45
+810,Matthew King,ECE,E03,Seminar,2026-04-19,18:50:12
+894,Amanda Walker,ECE,E02,Workshop,2026-04-15,03:09:11
+946,Thomas Jones,IT,E03,Seminar,2026-04-16,02:37:16
+500,Michael Smith,CS,E03,Seminar,2026-04-11,04:39:35
+128,Courtney Brown,ME,E03,Seminar,2026-04-13,18:51:17
+608,Gary Mcclure,Civil,E05,Coding Contest,2026-04-11,01:21:49
+934,Ariel Rich,ECE,E05,Coding Contest,2026-04-18,16:05:07
+860,Jennifer Rodriguez,Civil,E03,Seminar,2026-04-13,00:12:14
+369,Christopher Bishop,IT,E04,Tech Talk,2026-04-16,09:34:57
+861,Stephanie Taylor,ME,E01,Hackathon,2026-04-15,09:14:09
+445,Jonathan Lewis MD,Civil,E03,Seminar,2026-04-10,19:43:46
+975,Jay Taylor,ECE,E02,Workshop,2026-04-12,21:12:12
+341,Joseph Stewart,Civil,E05,Coding Contest,2026-04-13,22:42:28
+559,Eric Taylor,IT,E04,Tech Talk,2026-04-19,06:27:50
+159,Angela Brock,ECE,E03,Seminar,2026-04-13,12:48:45
+178,Brian Johnson,ECE,E04,Tech Talk,2026-04-19,19:43:59
+189,Jenny Frazier,IT,E05,Coding Contest,2026-04-10,23:28:49
+793,Megan Roberts,Civil,E01,Hackathon,2026-04-10,00:24:02
+622,Jason Brooks,IT,E02,Workshop,2026-04-13,02:38:43
+950,Mr. Philip Turner,ECE,E02,Workshop,2026-04-18,20:37:53
+731,Kenneth Petty,IT,E03,Seminar,2026-04-12,15:49:12
+658,Anthony Thomas,ECE,E01,Hackathon,2026-04-13,04:20:49
+281,Anthony George,ME,E02,Workshop,2026-04-19,06:15:07
+677,Timothy Martinez,CS,E01,Hackathon,2026-04-16,09:24:03
+278,Kim Smith,CS,E01,Hackathon,2026-04-10,00:00:12
+529,Christopher Cook,ECE,E03,Seminar,2026-04-15,00:48:55
+762,Kathleen White,ME,E01,Hackathon,2026-04-16,11:13:17
+915,David Villanueva,Civil,E04,Tech Talk,2026-04-12,20:06:18
+588,Antonio Grant,CS,E04,Tech Talk,2026-04-15,23:32:10
+251,Nicole Jordan,ME,E04,Tech Talk,2026-04-17,08:58:39
+897,Robert Wilson,ME,E01,Hackathon,2026-04-13,09:13:11
+182,David Robinson,ECE,E02,Workshop,2026-04-16,04:25:33
+145,Mark Black,ECE,E03,Seminar,2026-04-10,09:24:37
+104,Alyssa Scott,CS,E04,Tech Talk,2026-04-16,09:53:42
+414,Debra Sharp,IT,E03,Seminar,2026-04-19,22:33:17
+890,Colin Mason,ECE,E01,Hackathon,2026-04-12,16:31:31
+701,Mary Williams,ME,E01,Hackathon,2026-04-15,17:00:12
+544,Dale Osborne,Civil,E02,Workshop,2026-04-12,05:25:09
+521,Sharon Montgomery,ME,E03,Seminar,2026-04-11,13:53:53
+704,Cynthia Mahoney,CS,E03,Seminar,2026-04-16,09:32:06
+549,Shannon Montgomery,IT,E04,Tech Talk,2026-04-11,06:42:40
+232,Russell White,ECE,E01,Hackathon,2026-04-12,22:48:44
+450,Amanda Davis,ME,E04,Tech Talk,2026-04-15,00:23:55
+756,Terri Lloyd,ME,E01,Hackathon,2026-04-13,09:01:24
+742,Jamie Jensen,CS,E01,Hackathon,2026-04-16,12:51:47
+152,Mary Robinson,ECE,E03,Seminar,2026-04-17,04:37:28
+873,Nicole Miller,ECE,E03,Seminar,2026-04-16,15:06:44
+749,Nicholas Richardson,ME,E04,Tech Talk,2026-04-10,14:57:51
+715,Rodney Davis,IT,E02,Workshop,2026-04-10,06:11:22
+502,Mariah Wilson,IT,E02,Workshop,2026-04-15,06:27:21
+534,Ryan Chavez,Civil,E01,Hackathon,2026-04-10,12:47:51
+163,Darren Avery,ECE,E01,Hackathon,2026-04-12,13:50:54
+254,Teresa Buck,Civil,E01,Hackathon,2026-04-14,12:34:13
+126,Michael Evans,CS,E03,Seminar,2026-04-15,12:30:10
+608,Danielle Nelson,IT,E03,Seminar,2026-04-18,21:52:50
+971,Richard Joseph,Civil,E05,Coding Contest,2026-04-15,06:36:12
+937,Sherry Hart,IT,E05,Coding Contest,2026-04-18,08:12:58
+789,Elizabeth Fuentes,Civil,E01,Hackathon,2026-04-19,08:22:06
+999,Dale Walker,IT,E04,Tech Talk,2026-04-16,20:35:37
+988,Robin French,,E05,Coding Contest,2026-04-16,20:38:34
+721,Christopher Taylor,ME,E04,Tech Talk,2026-04-14,14:48:34
+940,Tiffany Wolf,Civil,E01,Hackathon,2026-04-16,22:09:25
+793,Gregory Adams,Civil,E05,Coding Contest,2026-04-12,08:32:41
+633,Jay Brandt,ECE,E05,Coding Contest,2026-04-16,06:18:23
+444,Brandon White,CS,E05,Coding Contest,2026-04-19,09:06:13
+379,Alyssa Stevens,IT,E03,Seminar,2026-04-11,11:06:38
+217,Karen Evans,CS,E04,Tech Talk,2026-04-15,02:33:40
+423,John Garcia,CS,E03,Seminar,2026-04-16,09:11:05
+806,Heidi Evans,IT,E01,Hackathon,2026-04-10,04:53:24
+834,David Johnson,ECE,E04,Tech Talk,2026-04-14,17:33:43
+943,Cynthia Frye,Civil,E01,Hackathon,2026-04-11,06:50:58
+382,Thomas Woods,CS,E04,Tech Talk,2026-04-13,18:41:26
+177,Jared Davis,CS,E02,Workshop,2026-04-18,08:38:05
+943,Paul Jordan,IT,E02,Workshop,2026-04-12,06:53:20
+400,Hailey Austin,ECE,E04,Tech Talk,2026-04-17,03:17:14
+722,Donald Scott,IT,E04,Tech Talk,2026-04-16,12:11:20
+629,Brooke Rosario,CS,E01,Hackathon,2026-04-11,15:54:34
+735,Shari Porter,Civil,E01,Hackathon,2026-04-16,18:15:38
+535,Gary Vaughn,,E02,Workshop,2026-04-10,08:40:40
+573,Jeffrey Walker,ME,E04,Tech Talk,2026-04-16,04:43:14
+162,Catherine Sanders,ME,E05,Coding Contest,2026-04-13,23:24:25
+760,Susan Chaney,CS,E04,Tech Talk,2026-04-19,06:38:40
+152,Patrick Coffey,ECE,E01,Hackathon,2026-04-10,08:11:21
+333,Eric Hale,Civil,E01,Hackathon,2026-04-11,05:26:54
+791,Heather Medina,CS,E03,Seminar,2026-04-12,18:05:05
+184,Justin Harris,IT,E04,Tech Talk,2026-04-12,03:07:11
+148,Jeremy Freeman,ECE,E05,Coding Contest,2026-04-16,15:42:07
+122,Richard Collier Jr.,CS,E02,Workshop,2026-04-14,20:28:52
+861,Charles Mitchell,CS,E05,Coding Contest,2026-04-16,21:29:49
+346,Raymond Mcintyre,CS,E03,Seminar,2026-04-13,00:34:19
+520,Connor Bond,Civil,E03,Seminar,2026-04-16,02:25:44
+811,Bradley Hicks,IT,E04,Tech Talk,2026-04-15,11:16:25
+251,Mike Miller,ME,E05,Coding Contest,2026-04-19,17:24:10
+126,Lynn Hill,ME,E02,Workshop,2026-04-12,11:52:50
+527,Michael Freeman,CS,E04,Tech Talk,2026-04-19,00:24:25
+375,Gary Forbes,Civil,E01,Hackathon,2026-04-11,21:09:19
+542,Ryan Mckee,CS,E05,Coding Contest,2026-04-15,02:56:11
+676,Mary Anderson,Civil,E05,Coding Contest,2026-04-11,06:24:46
+521,Nancy Johnson,ME,E01,Hackathon,2026-04-11,12:38:29
+500,Amanda Jones,Civil,E03,Seminar,2026-04-18,03:03:51
+698,David Watson,Civil,E04,Tech Talk,2026-04-11,10:55:20
+742,Jack Lamb,CS,E04,Tech Talk,2026-04-15,12:31:14
+284,Rose Nolan,ECE,E04,Tech Talk,2026-04-11,16:59:58
+450,Jonathan Parker,Civil,E03,Seminar,2026-04-10,11:26:42
+477,Eric Smith,Civil,E02,Workshop,2026-04-14,21:42:24
+325,Casey Leach,ME,E05,Coding Contest,2026-04-10,08:02:00
+421,Terry Bennett,CS,E04,Tech Talk,2026-04-10,07:33:45
+572,Cameron Jones,IT,E03,Seminar,2026-04-15,13:27:56
+212,Taylor Jones,CS,E05,Coding Contest,2026-04-13,05:13:34
+353,Martin Davis,CS,E03,Seminar,2026-04-15,20:17:33
+105,Robert Lucas,Civil,E03,Seminar,2026-04-17,03:07:17
+373,Carol Fox,CS,E03,Seminar,2026-04-19,17:19:30
+668,Sean Greene,ECE,E02,Workshop,2026-04-13,23:52:09
+471,Nathan Perez,ECE,E03,Seminar,2026-04-18,21:47:15
+566,Stuart Wong,CS,E04,Tech Talk,2026-04-15,14:03:05
+831,Oscar Lee,ME,E04,Tech Talk,2026-04-11,06:34:57
+988,Stacy Garrett,ME,E02,Workshop,2026-04-16,19:14:14
+841,John Cantrell,ECE,E04,Tech Talk,2026-04-18,01:57:40
+294,Carol Wang,ECE,E05,Coding Contest,2026-04-18,07:59:31
+628,David Kemp,ECE,E05,Coding Contest,2026-04-10,22:03:16
+221,Kevin Shannon,ECE,E01,Hackathon,2026-04-10,17:06:52
+965,Amanda Yates,CS,E03,Seminar,2026-04-13,18:02:52
+735,Daryl Rodriguez,IT,E03,Seminar,2026-04-19,23:18:19
+393,Marcus Jenkins,Civil,E01,Hackathon,2026-04-12,12:14:01
+580,Amy Hammond,IT,E05,Coding Contest,2026-04-12,16:44:59
+933,Julie Hamilton,IT,E03,Seminar,2026-04-15,18:14:16
+812,Stacy Burnett,IT,E05,Coding Contest,2026-04-18,12:41:45
+721,Matthew Dunn,IT,E02,Workshop,2026-04-19,20:52:54
+511,Tracy Saunders,IT,E02,Workshop,2026-04-17,09:44:01
+441,Jonathan Wagner,ME,E01,Hackathon,2026-04-14,21:08:36
+145,Johnny Howard,ECE,E05,Coding Contest,2026-04-11,17:14:07
+121,Donna Taylor,ME,E01,Hackathon,2026-04-12,23:57:57
+242,Keith Ramos Jr.,IT,E03,Seminar,2026-04-17,12:32:18
+731,Jeffrey Walker,ECE,E01,Hackathon,2026-04-11,06:46:49
+676,Eric Savage,CS,E01,Hackathon,2026-04-11,08:18:30
+718,Kristina Fuentes,ECE,E01,Hackathon,2026-04-13,18:40:40
+642,Darrell Moore,ECE,E02,Workshop,2026-04-12,22:35:17
+910,Mackenzie Myers,ECE,E04,Tech Talk,2026-04-15,19:18:20
+211,Peter Stein,CS,E02,Workshop,2026-04-16,18:03:37
+851,Dustin Roberts,ME,E01,Hackathon,2026-04-19,20:38:05
+216,Denise Romero,ECE,E05,Coding Contest,2026-04-11,01:29:36
+253,Bridget Hinton DDS,Civil,E02,Workshop,2026-04-17,13:16:27
+156,Micheal Romero,CS,E02,Workshop,2026-04-11,11:36:04
+173,Anthony Mcbride,Civil,E04,Tech Talk,2026-04-18,12:22:31
+352,Michael Key,ECE,E03,Seminar,2026-04-18,19:03:03
+425,Mackenzie Barrett,ECE,E03,Seminar,2026-04-18,17:28:28
+437,Austin Rodriguez,CS,E01,Hackathon,2026-04-11,13:06:01
+800,Brett Peters,IT,E01,Hackathon,2026-04-14,01:33:49
+996,Dennis Montgomery,ECE,E05,Coding Contest,2026-04-19,09:07:30
+418,Veronica Bass,ME,E02,Workshop,2026-04-19,19:52:38
+768,Teresa Scott,ME,E02,Workshop,2026-04-19,02:19:27
+336,Jennifer Greene,CS,E05,Coding Contest,2026-04-19,19:07:15
+966,Sierra White,CS,E01,Hackathon,2026-04-18,20:19:35
+849,Franklin Johnson,Civil,E02,Workshop,2026-04-12,07:14:37
+205,Kathleen Liu,ME,E04,Tech Talk,2026-04-18,19:32:22
+687,George Vasquez,IT,E01,Hackathon,2026-04-18,21:18:25
+694,James Lam,,E04,Tech Talk,2026-04-18,10:15:41
+552,Tasha Horn,CS,E02,Workshop,2026-04-14,01:16:13
+521,David Simon,ME,E02,Workshop,2026-04-11,00:28:33
+925,Tiffany Taylor,ME,E02,Workshop,2026-04-12,05:40:06
+955,Brian Long,,E01,Hackathon,2026-04-11,15:40:59
+978,Dorothy Yu,ME,E05,Coding Contest,2026-04-16,16:53:18
+775,Anthony Griffith,CS,E02,Workshop,2026-04-17,00:36:48
+852,Teresa Brown,Civil,E05,Coding Contest,2026-04-15,17:06:08
+901,Joseph Thompson Jr.,ME,E04,Tech Talk,2026-04-14,12:26:01
+760,Michael Wiggins,Civil,E03,Seminar,2026-04-12,18:31:43
+967,Jordan Page,ECE,E03,Seminar,2026-04-12,10:33:31
+898,Denise Crosby,IT,E02,Workshop,2026-04-10,20:52:28
+174,Joseph Jackson,,E05,Coding Contest,2026-04-16,14:32:04
+918,David Brooks,CS,E01,Hackathon,2026-04-19,22:00:22
+422,Matthew Johnson,Civil,E05,Coding Contest,2026-04-18,07:48:11
+601,Dustin Dorsey,IT,E05,Coding Contest,2026-04-13,09:09:42
+454,Caitlin Nelson,CS,E04,Tech Talk,2026-04-11,07:12:29
+162,James Dunn,ECE,E03,Seminar,2026-04-16,11:16:29
+898,Kelly Gray,Civil,E02,Workshop,2026-04-19,17:31:35
+851,Kimberly Mcbride,ME,E04,Tech Talk,2026-04-15,19:14:14
+326,Hannah Hardy,CS,E01,Hackathon,2026-04-10,01:10:00
+786,Laurie French,Civil,E05,Coding Contest,2026-04-10,14:22:27
+797,Brittany Valdez,IT,E02,Workshop,2026-04-13,08:52:13
+282,Matthew Gray,ME,E04,Tech Talk,2026-04-12,07:44:09
+381,Carlos Obrien,IT,E04,Tech Talk,2026-04-16,22:05:29
+185,Adam Jones,,E03,Seminar,2026-04-15,03:31:48
+725,James Williams,CS,E05,Coding Contest,2026-04-19,15:53:38
+666,Christina Young,ME,E04,Tech Talk,2026-04-14,22:03:45
+973,Shelly Burns,IT,E03,Seminar,2026-04-14,12:19:07
+400,Joseph Wilson,Civil,E02,Workshop,2026-04-10,05:11:09
+232,Kevin Simpson,ME,E03,Seminar,2026-04-15,18:10:03
+187,Pamela Phillips,ECE,E05,Coding Contest,2026-04-15,05:14:28
+554,Angel Lee,ECE,E02,Workshop,2026-04-15,00:38:59
+759,Pamela Jones,ME,E02,Workshop,2026-04-15,04:01:26
+776,Richard Norman,Civil,E01,Hackathon,2026-04-19,03:36:36
+704,Andrew Hamilton,ME,E03,Seminar,2026-04-11,05:29:00
+343,Edward Walker,ME,E03,Seminar,2026-04-12,11:45:35
+993,Pamela Romero PhD,ME,E01,Hackathon,2026-04-13,11:32:21
+116,Alexander Davis,ME,E04,Tech Talk,2026-04-18,23:01:01
+599,Jacob Butler,ME,E01,Hackathon,2026-04-13,15:54:02
+100,Robin Hicks,IT,E05,Coding Contest,2026-04-10,13:23:27
+769,Mark Robinson,ECE,E05,Coding Contest,2026-04-12,21:17:02
+243,Victoria Hodges,IT,E03,Seminar,2026-04-14,06:35:23
+471,Deborah Clark,CS,E04,Tech Talk,2026-04-16,06:41:47
+247,Frances Gibbs,ECE,E05,Coding Contest,2026-04-16,20:42:34
+916,Kim Yang,ECE,E05,Coding Contest,2026-04-18,10:08:36
+891,Laurie Hall,IT,E05,Coding Contest,2026-04-15,21:49:06
+829,Omar Elliott,IT,E01,Hackathon,2026-04-13,07:15:29
+385,Jason Marquez,CS,E03,Seminar,2026-04-10,22:46:56
+621,Eric Mccoy,CS,E05,Coding Contest,2026-04-12,23:43:50
+114,Scott Hicks,CS,E04,Tech Talk,2026-04-12,04:58:28
+763,Glen Cunningham,ME,E02,Workshop,2026-04-14,11:36:57
+868,James Brooks,Civil,E03,Seminar,2026-04-12,02:23:16
+164,Jacqueline Lee,ME,E03,Seminar,2026-04-17,18:28:35
+474,Joanna Ramirez,CS,E01,Hackathon,2026-04-14,11:24:01
+659,Charles Goodman,Civil,E04,Tech Talk,2026-04-16,14:28:05
+736,Cindy White,ECE,E03,Seminar,2026-04-18,03:02:12
+236,Jasmin Taylor,CS,E04,Tech Talk,2026-04-17,07:46:04
+176,Lisa Keith,Civil,E05,Coding Contest,2026-04-13,11:36:21
+485,David Cook,CS,E01,Hackathon,2026-04-16,10:10:13
+168,John Bond,IT,E02,Workshop,2026-04-13,23:53:12
+393,Jamie Riley,IT,E03,Seminar,2026-04-14,13:49:06
+563,Richard Thomas,Civil,E02,Workshop,2026-04-18,18:56:02
+757,Jeanne Carson,CS,E03,Seminar,2026-04-19,19:56:41
+680,David Joseph,CS,E01,Hackathon,2026-04-12,21:28:38
+709,Theodore Shaw,ME,E03,Seminar,2026-04-12,12:03:02
+897,Edward Nichols,IT,E05,Coding Contest,2026-04-18,22:11:16
+498,Kim Frank,IT,E04,Tech Talk,2026-04-19,07:28:23
+461,Isaac Conley,IT,E04,Tech Talk,2026-04-14,01:06:46
+547,Carla Oneal,ME,E02,Workshop,2026-04-16,06:25:48
+404,Nicholas Moore,Civil,E01,Hackathon,2026-04-13,03:18:32
+809,Ashlee Smith,ECE,E04,Tech Talk,2026-04-18,03:20:24
+651,Teresa Willis,IT,E03,Seminar,2026-04-12,04:12:30
+195,Brandi Grimes,CS,E05,Coding Contest,2026-04-12,15:01:56
+737,Mary Smith,ME,E04,Tech Talk,2026-04-18,10:36:34
+722,James Sparks,Civil,E03,Seminar,2026-04-16,11:43:22
+188,Donna Reynolds,CS,E04,Tech Talk,2026-04-10,02:30:07
+574,Kelly Stephens,IT,E03,Seminar,2026-04-17,06:54:51
+286,Melanie Cox,Civil,E01,Hackathon,2026-04-19,13:15:14
+961,Lawrence Jacobs,IT,E02,Workshop,2026-04-14,18:29:33
+852,James Owens,ECE,E05,Coding Contest,2026-04-13,12:48:34
+919,Jason Silva PhD,Civil,E03,Seminar,2026-04-17,01:30:21
+908,Tina Tate,Civil,E04,Tech Talk,2026-04-16,09:56:54
+556,Patricia Davis,ME,E03,Seminar,2026-04-14,21:53:19
+767,Gary Holmes,IT,E01,Hackathon,2026-04-15,01:09:52
+850,Eric Cook,IT,E02,Workshop,2026-04-11,23:48:39
+726,Kimberly Clark,ECE,E04,Tech Talk,2026-04-15,18:56:37
+576,Mark Allen,Civil,E05,Coding Contest,2026-04-10,01:03:14
+265,Brandy Cisneros,CS,E02,Workshop,2026-04-12,07:47:35
+406,Melissa Schultz,IT,E02,Workshop,2026-04-11,17:29:30
+410,Deborah Stewart,IT,E03,Seminar,2026-04-14,02:58:50
+264,Rebecca Rios,IT,E04,Tech Talk,2026-04-17,07:45:53
+185,Alison Hamilton,ME,E05,Coding Contest,2026-04-12,13:14:24
+952,Jon Wright,ECE,E01,Hackathon,2026-04-15,21:13:24
+944,Erin Allen,,E03,Seminar,2026-04-10,10:39:39
+987,Alice Gonzalez DDS,CS,E05,Coding Contest,2026-04-11,03:28:31
+172,Travis Coffey,Civil,E02,Workshop,2026-04-17,02:36:53
+643,Melissa Schwartz,ECE,E02,Workshop,2026-04-13,19:10:42
+776,Claudia Sharp,IT,E04,Tech Talk,2026-04-14,02:03:54
+403,Nicole Little,CS,E01,Hackathon,2026-04-19,16:44:44
+198,Jason Gonzalez,IT,E03,Seminar,2026-04-16,23:52:12
+190,Sandra Simmons,ECE,E02,Workshop,2026-04-15,10:45:05
+691,David Leonard,Civil,E03,Seminar,2026-04-15,01:10:07
+320,Bobby Levine,ECE,E03,Seminar,2026-04-19,07:04:15
+785,Jason Lopez,ECE,E04,Tech Talk,2026-04-17,23:21:36
+864,Katie Eaton,CS,E03,Seminar,2026-04-19,04:14:14
+704,John Ramsey,IT,E04,Tech Talk,2026-04-14,05:19:25
+744,Jessica Wilson,ECE,E05,Coding Contest,2026-04-15,03:48:06
+520,Sherry Roberts,CS,E05,Coding Contest,2026-04-13,16:45:25
+596,Bryan Dennis,IT,E05,Coding Contest,2026-04-19,13:59:47
+312,Edward Williams,Civil,E05,Coding Contest,2026-04-12,00:12:57
+987,Jessica Valenzuela,IT,E01,Hackathon,2026-04-17,15:04:59
+542,Taylor Wright,IT,E01,Hackathon,2026-04-11,23:57:44
+971,Thomas Martin,Civil,E02,Workshop,2026-04-17,22:56:41
+704,Emily Hernandez,CS,E03,Seminar,2026-04-12,10:46:59
+760,Brian Anderson,CS,E01,Hackathon,2026-04-16,09:13:11
+580,Jennifer Esparza,ECE,E04,Tech Talk,2026-04-16,04:12:17
+883,Jason Maxwell,ME,E05,Coding Contest,2026-04-18,23:59:27
+326,Adam Bonilla,Civil,E04,Tech Talk,2026-04-18,08:26:35
+218,Joseph Little,Civil,E05,Coding Contest,2026-04-11,08:38:02
+808,Joseph Gonzalez,Civil,E04,Tech Talk,2026-04-18,20:55:12
+798,Jason Hill,IT,E04,Tech Talk,2026-04-11,14:21:45
+328,Jennifer Hall,ECE,E02,Workshop,2026-04-13,01:13:43
+579,Daniel Morgan,ECE,E05,Coding Contest,2026-04-14,00:00:47
+609,Catherine Malone,Civil,E04,Tech Talk,2026-04-15,10:49:20
+492,Vincent Jones,ME,E03,Seminar,2026-04-17,12:14:57
+757,Robert Ward,IT,E03,Seminar,2026-04-16,19:01:36
+463,Dylan Adams,ECE,E02,Workshop,2026-04-13,23:36:49
+585,Jose Garrett,CS,E02,Workshop,2026-04-15,09:01:15
+730,Kendra Ferguson,ECE,E01,Hackathon,2026-04-13,03:41:43
+894,Samantha Bailey,Civil,E01,Hackathon,2026-04-15,13:05:30
+622,Patricia Armstrong,ME,E03,Seminar,2026-04-13,23:56:22
+395,Alexandria Hoffman,ECE,E05,Coding Contest,2026-04-18,23:26:46
+599,Hayley Buck,ME,E05,Coding Contest,2026-04-16,20:44:52
+577,Alexis Jones,ECE,E02,Workshop,2026-04-16,09:53:49
+235,Leslie Bates,ECE,E05,Coding Contest,2026-04-15,05:52:40
+869,Joseph Wilson,ECE,E01,Hackathon,2026-04-12,13:46:16
+459,Melanie Williams,ECE,E01,Hackathon,2026-04-10,05:54:57
+707,Matthew Pope,CS,E04,Tech Talk,2026-04-14,11:03:49
+410,Stephanie Young,ECE,E01,Hackathon,2026-04-14,03:18:11
+221,Bryan Kim,Civil,E02,Workshop,2026-04-19,13:42:09
+969,Brenda Kelly,Civil,E02,Workshop,2026-04-13,00:33:06
+117,Scott Le,ECE,E01,Hackathon,2026-04-17,03:53:40
+383,Maurice Perez,CS,E05,Coding Contest,2026-04-12,21:03:44
+784,Michael Flores,ME,E04,Tech Talk,2026-04-12,01:40:33
+514,Cody Cooper,CS,E04,Tech Talk,2026-04-16,01:31:56
+939,Taylor Dixon,ECE,E03,Seminar,2026-04-18,19:21:18
+882,Darren Smith,ME,E02,Workshop,2026-04-18,15:01:57
+810,Michelle Carney,ECE,E01,Hackathon,2026-04-10,02:27:19
+742,Austin Kelly,CS,E02,Workshop,2026-04-17,08:15:57
+251,Erin Mathis,IT,E04,Tech Talk,2026-04-17,22:46:07
+596,Jackson Callahan,ME,E05,Coding Contest,2026-04-13,09:47:44
+310,Taylor Thompson,CS,E03,Seminar,2026-04-14,22:51:29
+419,Carl Griffin,ME,E05,Coding Contest,2026-04-13,09:44:19
+390,Jessica Allen,ECE,E05,Coding Contest,2026-04-18,03:07:19
+513,Lisa Fox,IT,E04,Tech Talk,2026-04-10,14:07:49
+577,Monica Stevens,CS,E04,Tech Talk,2026-04-16,18:44:39
+455,Katherine Ferrell,ECE,E01,Hackathon,2026-04-14,07:06:14
+337,Jeremiah Christian,ECE,E04,Tech Talk,2026-04-16,01:06:54
+249,Karen Foster,IT,E03,Seminar,2026-04-10,00:22:34
+415,Frederick Davis,CS,E05,Coding Contest,2026-04-12,07:18:26
+528,Russell Gonzales,ME,E01,Hackathon,2026-04-14,12:58:31
+668,Kelsey Rios,Civil,E02,Workshop,2026-04-13,14:36:02
+364,Nancy Wells,ECE,E01,Hackathon,2026-04-13,15:59:57
+484,Donna Carter,ECE,E02,Workshop,2026-04-18,21:58:13
+241,Felicia Donovan,ECE,E01,Hackathon,2026-04-17,19:24:10
+627,Kent Hoffman,ECE,E03,Seminar,2026-04-14,14:20:46
+683,Jeffrey Campbell,CS,E04,Tech Talk,2026-04-10,12:47:57
+874,Ashley Zimmerman,Civil,E03,Seminar,2026-04-17,02:57:04
+141,Karen Blake,ME,E05,Coding Contest,2026-04-12,22:45:12
+291,Joshua Baker,ECE,E01,Hackathon,2026-04-14,05:21:27
+351,Isaac Burns,CS,E02,Workshop,2026-04-15,02:10:58
+875,Billy Page,IT,E05,Coding Contest,2026-04-11,03:05:25
+714,Richard Castaneda,ECE,E03,Seminar,2026-04-10,06:46:32
+944,Kathleen Gomez,IT,E04,Tech Talk,2026-04-14,18:09:17
+924,Margaret Reyes,,E04,Tech Talk,2026-04-11,22:51:06
+569,Jessica Cook,Civil,E04,Tech Talk,2026-04-16,06:15:04
+542,Alec Williams,Civil,E04,Tech Talk,2026-04-18,09:58:13
+842,Charles Alvarez,IT,E05,Coding Contest,2026-04-15,08:33:54
+485,Kevin Lee,Civil,E04,Tech Talk,2026-04-12,07:59:14
+717,Tracy Campos,ME,E05,Coding Contest,2026-04-13,07:59:54
+204,Timothy Tyler,CS,E01,Hackathon,2026-04-19,12:04:55
+857,Alexander Jimenez,Civil,E04,Tech Talk,2026-04-18,07:49:52
+202,Eric Atkinson,Civil,E01,Hackathon,2026-04-17,13:35:19
+688,Jeremy Combs,Civil,E01,Hackathon,2026-04-15,14:46:21
+310,Gary Brooks,ECE,E02,Workshop,2026-04-13,13:12:43
+522,Heather Freeman,ECE,E03,Seminar,2026-04-14,03:44:19
+211,David Simmons,CS,E03,Seminar,2026-04-15,14:25:10
+956,Lynn Myers,ECE,E05,Coding Contest,2026-04-12,00:28:31
+829,Neil Cobb,IT,E03,Seminar,2026-04-16,01:10:32
+634,Sarah Williams,Civil,E03,Seminar,2026-04-17,02:28:44
+654,Lisa Bryant,CS,E02,Workshop,2026-04-18,21:17:14
+987,Cheryl Barnes,CS,E05,Coding Contest,2026-04-11,17:59:10
+822,Lindsey Miller,CS,E03,Seminar,2026-04-14,03:17:45
+226,Tracy Mckinney,ME,E01,Hackathon,2026-04-19,12:30:27
+937,Michael Rodriguez,ECE,E02,Workshop,2026-04-11,00:45:30
+584,Jessica Cox,IT,E01,Hackathon,2026-04-11,09:44:50
+387,Nathaniel Lawrence,IT,E02,Workshop,2026-04-19,10:12:15
+481,Shane Combs DDS,CS,E05,Coding Contest,2026-04-18,09:36:56
+130,Paul Jacobs,Civil,E03,Seminar,2026-04-19,17:12:34
+564,Dale Stewart,CS,E02,Workshop,2026-04-18,16:29:14
+771,Monique Cross,ECE,E05,Coding Contest,2026-04-11,06:27:11
+616,Anthony Evans,ECE,E03,Seminar,2026-04-15,06:08:44
+752,Jessica Bush,CS,E04,Tech Talk,2026-04-18,12:21:58
+112,Ann Rogers,ME,E01,Hackathon,2026-04-18,02:10:13
+116,Mr. William Reynolds,ME,E02,Workshop,2026-04-14,13:29:13
+486,Jennifer Burnett,Civil,E01,Hackathon,2026-04-15,16:28:15
+448,Megan Gay,Civil,E01,Hackathon,2026-04-11,06:46:53
+939,Marcus Luna,IT,E02,Workshop,2026-04-14,21:55:35
+508,Andrea Perez,ME,E05,Coding Contest,2026-04-16,09:00:32
+674,Joshua Hicks,CS,E05,Coding Contest,2026-04-17,21:43:09
+538,Chad Wright,ECE,E05,Coding Contest,2026-04-14,09:34:53
+939,Brandon Peters,ECE,E04,Tech Talk,2026-04-18,00:38:32
+956,Andrea Dickerson,ECE,E04,Tech Talk,2026-04-10,05:27:22
+700,Travis Sanders,ECE,E01,Hackathon,2026-04-18,22:11:44
+905,Ashley Miller,CS,E03,Seminar,2026-04-14,14:39:02
+413,John Lopez,IT,E01,Hackathon,2026-04-16,14:49:42
+845,Richard Allen,CS,E01,Hackathon,2026-04-11,23:42:05
+318,Paul Summers,CS,E05,Coding Contest,2026-04-16,08:00:59
+810,Morgan Bryant,CS,E02,Workshop,2026-04-11,21:02:30
+759,Jamie West,IT,E04,Tech Talk,2026-04-14,06:58:07
+111,Lisa Smith,ECE,E05,Coding Contest,2026-04-11,13:14:01
+123,Jacob Lawrence,ME,E04,Tech Talk,2026-04-11,14:35:58
+536,Benjamin Jackson,CS,E04,Tech Talk,2026-04-17,01:25:25
+418,Cassandra Boyd,CS,E02,Workshop,2026-04-12,21:06:40
+717,Mrs. Carrie White,ECE,E02,Workshop,2026-04-12,19:40:29
+758,Stephen Thomas,CS,E03,Seminar,2026-04-17,19:33:59
+143,Andrea Smith,CS,E05,Coding Contest,2026-04-17,04:11:02
+692,Jared Anderson,Civil,E02,Workshop,2026-04-12,03:56:40
+495,Mark Nelson,CS,E02,Workshop,2026-04-10,04:54:18
+166,Toni Braun,ME,E01,Hackathon,2026-04-16,02:47:34
+359,Nicole Ramos,ECE,E01,Hackathon,2026-04-19,17:20:58
+934,Megan Fuentes,ME,E01,Hackathon,2026-04-14,06:43:00
+533,Brenda Baker,CS,E05,Coding Contest,2026-04-13,15:09:09
+737,Jenna Drake,IT,E05,Coding Contest,2026-04-13,11:51:10
+661,Noah Allen,Civil,E01,Hackathon,2026-04-17,07:45:33
+522,Michael Perry,ECE,E02,Workshop,2026-04-14,20:03:41
+270,Carla Jackson,IT,E04,Tech Talk,2026-04-15,14:03:47
+668,Abigail Goodwin,ECE,E02,Workshop,2026-04-14,20:28:43
+468,Teresa Hoffman,CS,E02,Workshop,2026-04-12,10:15:08
+363,Victor Banks,ME,E02,Workshop,2026-04-13,23:17:40
+966,Christopher Smith,ME,E04,Tech Talk,2026-04-16,23:19:37
+776,Jesse Dunn,,E02,Workshop,2026-04-12,20:27:07
+818,Diane Crawford,CS,E04,Tech Talk,2026-04-18,01:38:39
+986,Justin Mckay,ECE,E03,Seminar,2026-04-11,06:20:43
+950,Curtis Mcmillan,ECE,E02,Workshop,2026-04-10,03:17:52
+749,Ryan Adkins,ME,E02,Workshop,2026-04-15,08:59:53
+288,Cameron Stephens,ECE,E04,Tech Talk,2026-04-15,16:56:15
+816,James Pham,ECE,E01,Hackathon,2026-04-10,09:49:33
+180,Virginia Heath,CS,E02,Workshop,2026-04-11,11:49:49
+460,Devin Carpenter,ME,E04,Tech Talk,2026-04-15,21:58:27
+889,Denise Bell,ME,E02,Workshop,2026-04-16,22:46:45
+502,Anthony Gonzalez,ECE,E01,Hackathon,2026-04-11,05:55:03
+758,Angela Thomas,CS,E01,Hackathon,2026-04-17,21:26:07
+276,Stephanie Khan,ME,E04,Tech Talk,2026-04-14,15:49:05
+708,Heather Harmon,ME,E01,Hackathon,2026-04-18,08:46:27
+173,Elizabeth Brooks,ME,E03,Seminar,2026-04-17,06:06:26
+308,Amanda Dixon,Civil,E04,Tech Talk,2026-04-11,21:45:14
+658,Norman Palmer,ECE,E02,Workshop,2026-04-15,09:30:10
+554,Shawn Riddle,ECE,E03,Seminar,2026-04-17,18:39:37
+151,Scott Avila,ECE,E05,Coding Contest,2026-04-16,08:55:30
+958,Carolyn Solis,IT,E02,Workshop,2026-04-14,10:25:50
+470,Mark Noble,IT,E03,Seminar,2026-04-16,05:06:56
+677,Julie Trevino,Civil,E05,Coding Contest,2026-04-13,06:39:17
+969,Laurie Young,ME,E04,Tech Talk,2026-04-17,08:00:12
+791,Eric Kaiser,CS,E04,Tech Talk,2026-04-10,15:33:36
+623,Richard Huffman,ME,E04,Tech Talk,2026-04-18,22:33:36
+398,Danielle Hall,IT,E01,Hackathon,2026-04-13,12:06:22
+297,Thomas Nash,Civil,E03,Seminar,2026-04-14,15:49:14
+819,David Cruz,IT,E03,Seminar,2026-04-14,20:44:06
+847,Matthew Cruz,CS,E05,Coding Contest,2026-04-16,10:52:51
+677,Nicholas Smith,ME,E02,Workshop,2026-04-17,11:39:37
+412,Stephanie Zhang,Civil,E04,Tech Talk,2026-04-16,21:43:52
+439,Travis Campbell,ECE,E05,Coding Contest,2026-04-10,18:07:13
+361,Heather Fleming,ECE,E01,Hackathon,2026-04-14,03:10:27
+229,Paul Gilbert,CS,E02,Workshop,2026-04-12,06:22:37
+209,Samantha Lang,CS,E02,Workshop,2026-04-10,08:27:50
+837,Molly Ponce,,E02,Workshop,2026-04-18,23:15:32
+880,Amanda Hardy,ECE,E05,Coding Contest,2026-04-14,19:56:33
+901,Michael Howell,Civil,E05,Coding Contest,2026-04-19,03:51:32
+828,Wendy Guerrero DDS,Civil,E01,Hackathon,2026-04-19,18:01:21
+289,William Miranda,,E02,Workshop,2026-04-14,16:18:43
+565,Alexandra Wheeler,IT,E01,Hackathon,2026-04-10,00:57:48
+430,Lisa Hamilton,ME,E05,Coding Contest,2026-04-10,04:33:47
+219,Courtney Leach,ME,E05,Coding Contest,2026-04-13,04:34:56
+390,Thomas Jackson,Civil,E05,Coding Contest,2026-04-17,22:09:43
+898,Henry Wheeler,IT,E02,Workshop,2026-04-15,06:55:30
+318,Tina Jones,IT,E01,Hackathon,2026-04-15,02:11:28
+388,Ms. Jennifer Velazquez,IT,E05,Coding Contest,2026-04-16,19:40:18
+185,Samantha Wheeler,ME,E02,Workshop,2026-04-14,03:25:49
+506,Curtis Rivers,CS,E02,Workshop,2026-04-10,03:00:45
+788,Leslie Jordan,CS,E02,Workshop,2026-04-17,11:46:10
+410,Mark Walker,CS,E01,Hackathon,2026-04-14,19:57:51
+228,Kevin Greene,IT,E01,Hackathon,2026-04-10,03:02:19
+491,Melissa Smith,IT,E03,Seminar,2026-04-18,17:14:08
+349,Logan Franklin,ECE,E03,Seminar,2026-04-14,09:57:03
+655,Andrew Williams,ECE,E01,Hackathon,2026-04-14,04:07:19
+675,Christopher Phillips,CS,E04,Tech Talk,2026-04-15,23:12:46
+744,Nathan Martinez,ME,E01,Hackathon,2026-04-12,14:00:53
+557,Anna Webb,ME,E01,Hackathon,2026-04-19,18:08:08
+183,Erica Garcia,Civil,E03,Seminar,2026-04-14,11:35:21
+244,Audrey Woods,,E02,Workshop,2026-04-12,14:22:41
+803,Jacqueline Carson,IT,E05,Coding Contest,2026-04-14,13:11:37
+196,Stacey Hunt,CS,E01,Hackathon,2026-04-18,00:02:26
+244,Lisa Lewis,CS,E01,Hackathon,2026-04-16,00:38:01
+263,Gina Carey,Civil,E01,Hackathon,2026-04-19,03:10:12
+899,Christine Ali,CS,E02,Workshop,2026-04-14,03:39:59
+740,Erica Reyes,ME,E04,Tech Talk,2026-04-12,09:39:18
+546,Jason Martinez,CS,E03,Seminar,2026-04-18,01:18:31
+494,Daniel Gallagher,,E03,Seminar,2026-04-12,05:57:51
+728,Matthew Reed,Civil,E01,Hackathon,2026-04-16,13:02:19
+301,Anna Stuart,Civil,E03,Seminar,2026-04-19,17:41:32
+392,Rebecca Ramirez,ME,E02,Workshop,2026-04-11,18:30:02
+782,James Curry,CS,E01,Hackathon,2026-04-11,04:24:06
+654,Kelly Pruitt,ECE,E05,Coding Contest,2026-04-17,09:00:44
+695,Daniel Bean,IT,E05,Coding Contest,2026-04-19,16:36:46
+703,Teresa Crawford,IT,E01,Hackathon,2026-04-14,20:39:01
+239,Mike Soto,ME,E02,Workshop,2026-04-19,16:09:38
+728,Jennifer Copeland,CS,E02,Workshop,2026-04-15,13:41:18
+338,Adam Mcintyre,ECE,E02,Workshop,2026-04-17,08:01:10
+515,Lori Harris,ECE,E03,Seminar,2026-04-13,23:45:02
+286,Darlene Hoffman MD,CS,E03,Seminar,2026-04-10,15:47:14
+148,Julia Franklin,ECE,E02,Workshop,2026-04-18,21:50:24
+186,Cody Fry,ME,E05,Coding Contest,2026-04-13,03:02:03
+198,Eric Bentley,ECE,E03,Seminar,2026-04-11,20:55:11
+242,Chris Hernandez,ECE,E02,Workshop,2026-04-18,21:07:32
+891,Sarah Smith,ECE,E05,Coding Contest,2026-04-17,14:38:38
+318,Nancy Watson,Civil,E05,Coding Contest,2026-04-10,01:29:33
+172,Susan Ross,IT,E01,Hackathon,2026-04-17,20:21:43
+256,Hunter Brooks,ME,E02,Workshop,2026-04-11,04:59:32
+152,Jonathon Goodman,CS,E01,Hackathon,2026-04-19,04:09:06
+390,Crystal Martin,ME,E02,Workshop,2026-04-16,02:41:16
+631,Olivia Patel MD,ME,E04,Tech Talk,2026-04-13,11:47:46
+957,Cheyenne Bullock,,E01,Hackathon,2026-04-15,23:14:55
+608,Jennifer Chapman,ME,E02,Workshop,2026-04-10,23:29:24
+482,Richard Hall,CS,E03,Seminar,2026-04-15,00:33:53
+907,Adam Rivera,ECE,E04,Tech Talk,2026-04-16,04:45:55
+324,Christopher Whitney,IT,E05,Coding Contest,2026-04-14,11:57:15
+731,Debbie Miller,IT,E03,Seminar,2026-04-11,03:30:36
+772,James Barber,CS,E02,Workshop,2026-04-17,00:49:17
+971,Frank Collier,ECE,E03,Seminar,2026-04-19,05:29:33
+481,Shawn Wood,ME,E02,Workshop,2026-04-14,09:25:19
+348,John Dickerson MD,CS,E03,Seminar,2026-04-19,05:11:07
+379,Brandi Scott,IT,E03,Seminar,2026-04-15,20:35:30
+614,Mary Rodriguez,IT,E05,Coding Contest,2026-04-16,09:03:45
+739,April Sandoval,Civil,E03,Seminar,2026-04-10,11:06:56
+273,Matthew Zuniga,ME,E04,Tech Talk,2026-04-17,00:27:51
+616,Jessica Jacobs,ECE,E03,Seminar,2026-04-14,02:21:08
+157,Shari Brown,Civil,E04,Tech Talk,2026-04-15,07:54:06
+679,Heather Valencia,ME,E05,Coding Contest,2026-04-15,06:20:13
+108,Emily Johnson,ME,E05,Coding Contest,2026-04-13,09:00:45
+669,Zachary Whitaker,IT,E01,Hackathon,2026-04-17,20:52:32
+677,Christine Walters,CS,E01,Hackathon,2026-04-19,19:01:07
+459,Benjamin Holland,ECE,E01,Hackathon,2026-04-13,10:14:22
+837,Dr. Scott Hughes MD,ME,E02,Workshop,2026-04-18,11:19:03
+570,Shelly Holt,CS,E01,Hackathon,2026-04-13,04:07:28
+973,Lisa Rowe,ME,E02,Workshop,2026-04-16,01:36:52
+818,Jason Hanson,CS,E05,Coding Contest,2026-04-11,20:46:31
+812,Joseph Wilson,ECE,E05,Coding Contest,2026-04-17,18:19:28
+181,Laura Contreras,CS,E04,Tech Talk,2026-04-18,00:24:02
+455,John Reed,IT,E01,Hackathon,2026-04-17,07:48:23
+420,Richard Peterson,Civil,E01,Hackathon,2026-04-13,06:41:49
+803,Elizabeth Holmes,IT,E05,Coding Contest,2026-04-19,20:05:27
+396,Jackie Robles,CS,E01,Hackathon,2026-04-10,18:01:37
+861,Alexandra Lynch,ECE,E05,Coding Contest,2026-04-13,20:28:45
+301,Rachael Wright,Civil,E03,Seminar,2026-04-18,23:20:27
+616,Benjamin Anderson,CS,E02,Workshop,2026-04-15,11:14:27
+208,Sarah Barton,IT,E02,Workshop,2026-04-14,13:00:43
+231,Caleb Martinez,CS,E03,Seminar,2026-04-17,10:22:46
+509,Gregory Brown,IT,E04,Tech Talk,2026-04-17,22:13:23
+192,Roger Fields,ECE,E02,Workshop,2026-04-12,09:35:03
+237,Samantha Novak,ECE,E02,Workshop,2026-04-14,21:05:42
+287,Dylan Rodriguez DDS,CS,E04,Tech Talk,2026-04-10,08:53:55
+892,Kristie Graham,CS,E05,Coding Contest,2026-04-17,21:01:42
+881,Michelle Christian,ECE,E01,Hackathon,2026-04-18,04:38:36
+798,April Gonzalez,ECE,E02,Workshop,2026-04-10,08:50:12
+623,Joseph Patterson,IT,E03,Seminar,2026-04-12,10:48:20
+160,Sharon Garcia,ME,E01,Hackathon,2026-04-15,16:30:17
+516,Justin Peters,IT,E01,Hackathon,2026-04-15,09:49:34
+953,Austin Moody DVM,,E04,Tech Talk,2026-04-10,11:10:26
+508,Anthony Hardy,Civil,E05,Coding Contest,2026-04-10,18:59:39
+701,Deborah Singleton DDS,ME,E05,Coding Contest,2026-04-13,21:40:27
+297,Rose Garcia,CS,E05,Coding Contest,2026-04-11,20:41:35
+894,Steven Key,IT,E05,Coding Contest,2026-04-14,16:38:35
+404,David Spears,IT,E03,Seminar,2026-04-17,08:15:35
+846,Dana Poole,CS,E02,Workshop,2026-04-18,19:51:01
+740,Jamie Davis,ECE,E02,Workshop,2026-04-18,04:54:41
+227,Teresa Clark,Civil,E04,Tech Talk,2026-04-15,09:38:20
+422,Amy Fernandez,IT,E02,Workshop,2026-04-15,21:37:08
+253,Kirsten Rodriguez,IT,E02,Workshop,2026-04-13,07:12:53
+545,Kim Anderson,Civil,E03,Seminar,2026-04-14,04:49:43
+254,Jackson Perez,ECE,E03,Seminar,2026-04-10,16:33:32
+282,Michael Harris,ECE,E04,Tech Talk,2026-04-11,21:41:17
+208,Joann Thomas,Civil,E02,Workshop,2026-04-10,01:22:58
+761,Annette Ruiz,ECE,E01,Hackathon,2026-04-11,01:04:09
+881,Robert Richardson,ECE,E03,Seminar,2026-04-15,07:23:01
+476,Brooke Dean,ME,E01,Hackathon,2026-04-15,09:27:25
+682,Phillip Roberts,ME,E02,Workshop,2026-04-17,06:49:09
+183,Leslie Miller,Civil,E03,Seminar,2026-04-18,00:17:53
+852,Alexis Parrish,IT,E01,Hackathon,2026-04-12,00:44:09
+108,Ricky Young,CS,E02,Workshop,2026-04-12,09:53:26
+722,Michael Moran,CS,E02,Workshop,2026-04-14,00:07:34
+589,Sheri Brown,ECE,E02,Workshop,2026-04-11,21:33:10
+513,Peter Garner,Civil,E01,Hackathon,2026-04-15,02:23:44
+513,Gregory Middleton,IT,E01,Hackathon,2026-04-16,10:44:55
+334,Lindsay Bishop,Civil,E05,Coding Contest,2026-04-18,06:11:24
+964,Christopher Fisher,Civil,E03,Seminar,2026-04-12,20:16:44
+151,April Jimenez,CS,E04,Tech Talk,2026-04-13,20:16:50
+610,Pamela Perry,CS,E02,Workshop,2026-04-19,14:50:41
+285,Ms. Sandra Hughes,CS,E03,Seminar,2026-04-13,14:00:38
+208,Christy Rowland,CS,E03,Seminar,2026-04-18,22:11:14
+482,Patricia Brown,CS,E01,Hackathon,2026-04-13,00:22:31
+397,Danielle Turner,Civil,E02,Workshop,2026-04-14,00:17:21
+704,Debbie Johnson,ECE,E04,Tech Talk,2026-04-19,01:16:38
+786,David Goodman,IT,E01,Hackathon,2026-04-15,17:10:18
+435,Luis Guzman,IT,E04,Tech Talk,2026-04-17,18:20:22
+721,Angel Garcia,ME,E04,Tech Talk,2026-04-10,17:20:28
+177,Sara Cameron,ME,E02,Workshop,2026-04-14,04:55:26
+576,Renee Peterson,IT,E04,Tech Talk,2026-04-12,08:56:04
+351,Melissa Ortiz,IT,E03,Seminar,2026-04-13,23:33:10
+462,Trevor Harper,Civil,E05,Coding Contest,2026-04-14,06:24:30
+708,Dr. Daniel Wagner,IT,E02,Workshop,2026-04-11,16:08:53
+421,Michael Garcia,ECE,E03,Seminar,2026-04-19,11:30:53
+507,Terri Knapp,Civil,E03,Seminar,2026-04-10,13:27:47
+594,John Conley,Civil,E05,Coding Contest,2026-04-13,11:04:28
+464,Natalie Avila,ME,E03,Seminar,2026-04-11,04:18:45
+230,George Gonzales,IT,E03,Seminar,2026-04-12,02:27:17
+752,Martin Myers,Civil,E04,Tech Talk,2026-04-14,12:39:30
+437,Charlotte Howe,IT,E01,Hackathon,2026-04-18,03:31:20
+281,Drew Thompson,CS,E04,Tech Talk,2026-04-13,00:42:53
+186,Alejandro Patterson,Civil,E01,Hackathon,2026-04-11,09:55:57
+443,Tina Faulkner,ME,E05,Coding Contest,2026-04-19,03:36:17
+972,Mark Stokes,ME,E02,Workshop,2026-04-19,05:10:01
+679,Rachel Nichols,CS,E01,Hackathon,2026-04-10,19:44:35
+412,Jaime Pope,CS,E03,Seminar,2026-04-14,04:38:08
+744,Alexander Smith,Civil,E01,Hackathon,2026-04-11,16:04:46
+898,Maria Pennington,ECE,E02,Workshop,2026-04-12,14:38:34
+861,Matthew Yang,CS,E01,Hackathon,2026-04-19,10:57:37
+772,Justin Dudley,Civil,E03,Seminar,2026-04-16,09:35:08
+861,Ashley Harding,ME,E02,Workshop,2026-04-10,20:40:18
+863,Susan Nichols,ME,E05,Coding Contest,2026-04-11,02:27:08
+757,Shirley Owens,Civil,E03,Seminar,2026-04-17,14:28:50
+942,Samuel Foley,Civil,E01,Hackathon,2026-04-12,18:37:50
+717,Jessica Rich,CS,E01,Hackathon,2026-04-15,17:00:18
+159,Autumn Reed,,E05,Coding Contest,2026-04-13,23:48:42
+718,Brittany Watson,Civil,E04,Tech Talk,2026-04-16,02:26:51
+660,Daisy Fitzpatrick,Civil,E02,Workshop,2026-04-16,17:57:06
+445,James Davis,IT,E05,Coding Contest,2026-04-16,16:32:08
+896,Joanne Acosta,IT,E01,Hackathon,2026-04-18,06:27:58
+523,Sarah Brown,ECE,E02,Workshop,2026-04-12,14:43:26
+860,Jennifer White,CS,E01,Hackathon,2026-04-15,21:26:36
+376,Adam White,IT,E03,Seminar,2026-04-11,08:21:03
+575,Michael Wilson,ECE,E03,Seminar,2026-04-12,15:57:02
+512,Anna Haynes,ECE,E01,Hackathon,2026-04-11,17:53:49
+732,Mrs. Tina Valencia,Civil,E02,Workshop,2026-04-13,18:25:31
+685,Rodney White,ME,E01,Hackathon,2026-04-18,09:44:51
+428,Taylor Foster,IT,E03,Seminar,2026-04-16,05:24:48
+609,Jeffrey Barnes,IT,E03,Seminar,2026-04-16,02:53:35
+994,Denise Estrada,ME,E05,Coding Contest,2026-04-11,08:23:35
+314,Laurie Jones,IT,E04,Tech Talk,2026-04-17,22:05:52
+989,Brian Cook,ME,E04,Tech Talk,2026-04-19,19:36:44
+894,Amanda Gonzales,IT,E03,Seminar,2026-04-12,09:23:20
+839,Jermaine Price,ECE,E02,Workshop,2026-04-16,13:25:30
+689,Jennifer Smith,Civil,E02,Workshop,2026-04-14,06:05:26
+972,Erin Grant,CS,E01,Hackathon,2026-04-16,22:04:42
+721,Timothy Shepard,ECE,E01,Hackathon,2026-04-11,16:20:37
+366,John Wright,IT,E01,Hackathon,2026-04-17,12:05:08
+358,Christy Armstrong,ME,E01,Hackathon,2026-04-13,16:05:19
+245,Heidi Rowe,Civil,E03,Seminar,2026-04-11,23:48:04
+539,Douglas Byrd,ME,E04,Tech Talk,2026-04-17,02:00:38
+918,Henry Brennan,Civil,E02,Workshop,2026-04-12,23:21:50
+235,Christina Miller,Civil,E03,Seminar,2026-04-11,12:34:18
+413,Danielle Robinson,Civil,E04,Tech Talk,2026-04-16,16:08:21
+683,Tammie Franco,ME,E01,Hackathon,2026-04-16,16:11:18
+464,Robert Martin,CS,E04,Tech Talk,2026-04-19,07:27:31
+836,Taylor Ortiz,CS,E03,Seminar,2026-04-12,19:09:43
+254,Carlos Brewer,Civil,E03,Seminar,2026-04-13,22:36:53
+676,Brian Wade,IT,E01,Hackathon,2026-04-13,12:17:03
+853,Shaun Davis,IT,E01,Hackathon,2026-04-15,17:38:41
+536,Alexander Webb,Civil,E02,Workshop,2026-04-17,15:55:36
+975,Pamela Dennis,Civil,E05,Coding Contest,2026-04-16,08:35:07
+112,Douglas Schmidt,CS,E02,Workshop,2026-04-15,00:09:01
+151,Denise Alvarez,IT,E01,Hackathon,2026-04-10,13:33:56
+921,Jill Morgan MD,IT,E05,Coding Contest,2026-04-15,09:53:59
+429,Paul Heath,ME,E04,Tech Talk,2026-04-11,05:21:29
+221,Deborah Mcknight,ME,E01,Hackathon,2026-04-16,06:48:54
+226,Heidi Martinez,ME,E05,Coding Contest,2026-04-14,21:44:10
+207,Larry Jones,IT,E05,Coding Contest,2026-04-10,09:48:33
+195,Kathryn Lee,ECE,E01,Hackathon,2026-04-11,07:26:50
+155,Vanessa Wilson,Civil,E05,Coding Contest,2026-04-13,12:19:29
+357,Christine Stark,Civil,E01,Hackathon,2026-04-12,07:33:09
+296,Scott Cannon,Civil,E05,Coding Contest,2026-04-11,15:56:45
+210,Sandra Koch,CS,E03,Seminar,2026-04-12,13:23:18
+407,Maria Lloyd,ME,E02,Workshop,2026-04-14,11:47:44
+859,William Gibson,ECE,E02,Workshop,2026-04-18,15:27:09
+857,Dalton Myers,Civil,E02,Workshop,2026-04-19,02:39:16
+965,Darrell Garza,Civil,E02,Workshop,2026-04-17,05:57:17
+176,Donald Weber,IT,E01,Hackathon,2026-04-10,14:41:25
+304,Paula Bowers,Civil,E05,Coding Contest,2026-04-13,05:14:18
+901,Erica Davis,CS,E04,Tech Talk,2026-04-13,18:34:44
+456,Lisa Burns,Civil,E05,Coding Contest,2026-04-16,14:45:32
+610,Lisa Hardin,ECE,E05,Coding Contest,2026-04-14,20:20:12
+404,Lauren Crawford,ECE,E05,Coding Contest,2026-04-10,11:19:06
+362,Julie Vazquez DDS,CS,E03,Seminar,2026-04-10,12:22:02
+776,Jennifer Miller,IT,E05,Coding Contest,2026-04-17,06:07:20
+153,Albert Hobbs,ECE,E05,Coding Contest,2026-04-10,01:24:49
+448,Jamie Turner,ME,E03,Seminar,2026-04-17,05:00:23
+163,Natasha Chandler,CS,E03,Seminar,2026-04-12,00:32:39
+678,Jessica Harris,IT,E05,Coding Contest,2026-04-15,06:53:21
+172,Candace Williams,ME,E05,Coding Contest,2026-04-16,23:20:42
+410,Kathy Garcia,ME,E01,Hackathon,2026-04-10,15:15:24
+373,Scott Nelson,ME,E04,Tech Talk,2026-04-16,09:30:14
+592,April Carter,IT,E04,Tech Talk,2026-04-10,15:11:34
+517,Chad Dominguez,IT,E01,Hackathon,2026-04-11,18:00:51
+502,Rhonda Owens,Civil,E01,Hackathon,2026-04-19,16:27:05
+751,Jesus Brown,ME,E05,Coding Contest,2026-04-18,12:35:03
+372,Jennifer Marsh,ECE,E05,Coding Contest,2026-04-15,04:56:29
+447,Devon Mcgrath,CS,E03,Seminar,2026-04-11,17:26:32
+709,Kara Nolan,Civil,E04,Tech Talk,2026-04-14,04:33:11
+664,Sean Petty,Civil,E01,Hackathon,2026-04-14,15:53:39
+397,Larry Roth,CS,E04,Tech Talk,2026-04-17,06:00:30
+421,Sarah Simon,ME,E04,Tech Talk,2026-04-11,03:06:36
+376,Diana Watkins,IT,E02,Workshop,2026-04-19,02:41:43
+388,Zachary Jones,IT,E02,Workshop,2026-04-14,00:00:14
+803,Jillian Perry,ECE,E04,Tech Talk,2026-04-13,06:53:22
+192,Lisa Carson,ME,E01,Hackathon,2026-04-18,03:04:19
+690,Kevin Campbell,ME,E02,Workshop,2026-04-12,07:22:14
+528,Stephen Arnold,CS,E04,Tech Talk,2026-04-13,04:26:18
+278,Sandra Hoover,ME,E04,Tech Talk,2026-04-17,12:45:40
+306,Susan Parks,IT,E05,Coding Contest,2026-04-15,08:38:46
+397,Maria Ray,CS,E03,Seminar,2026-04-19,21:25:58
+843,Scott Dunn,Civil,E02,Workshop,2026-04-16,18:45:13
+532,Susan Mason,ME,E05,Coding Contest,2026-04-14,02:35:17
+500,Tyrone Gonzalez,IT,E05,Coding Contest,2026-04-14,19:36:34
+425,Jesus Elliott,CS,E05,Coding Contest,2026-04-13,19:46:24
+594,Jason Smith,ME,E03,Seminar,2026-04-14,07:15:31
+588,Mariah Williams,CS,E02,Workshop,2026-04-10,10:25:03
+651,Daniel Powell,Civil,E04,Tech Talk,2026-04-14,20:27:08
+235,Randy Bradley,ECE,E02,Workshop,2026-04-17,13:55:06
+292,Randy Sanchez,Civil,E02,Workshop,2026-04-18,05:57:10
+205,Sarah Dyer,ECE,E05,Coding Contest,2026-04-13,12:36:41
+215,Frank Graham,ME,E05,Coding Contest,2026-04-15,09:59:31
+854,Daniel Lowe,ECE,E03,Seminar,2026-04-13,21:00:27
+370,Ashley Beck,Civil,E04,Tech Talk,2026-04-17,06:48:16
+912,Ellen Schroeder,ECE,E01,Hackathon,2026-04-14,09:40:12
+893,Elizabeth Coleman,Civil,E01,Hackathon,2026-04-15,12:56:40
+319,John Smith,CS,E05,Coding Contest,2026-04-17,09:06:42
+316,Erin Lee,Civil,E01,Hackathon,2026-04-11,07:42:46
+444,Donna Moreno,ECE,E04,Tech Talk,2026-04-18,14:24:34
+224,Ryan Warren,IT,E02,Workshop,2026-04-19,17:12:02
+453,Sarah Mann,ECE,E02,Workshop,2026-04-18,21:33:44
+435,Ian Martin,ME,E03,Seminar,2026-04-14,17:07:41
+891,Michael Wolf,ME,E02,Workshop,2026-04-18,17:18:50
+199,Patrick Combs,IT,E02,Workshop,2026-04-17,12:34:58
+838,Ethan Velazquez,IT,E05,Coding Contest,2026-04-13,17:35:40
+377,Olivia Williams,CS,E01,Hackathon,2026-04-12,20:19:58
+205,Catherine Santos,CS,E04,Tech Talk,2026-04-13,09:57:54
+640,Rebecca Stuart,ME,E04,Tech Talk,2026-04-10,21:23:25
+295,Kimberly Thompson,IT,E05,Coding Contest,2026-04-13,15:21:01
+891,Jennifer Oneill,Civil,E02,Workshop,2026-04-19,01:35:52
+179,Brenda Freeman,IT,E05,Coding Contest,2026-04-18,22:16:14
+498,Martha Peterson,ME,E02,Workshop,2026-04-11,22:35:22
+989,Caitlin Wyatt,ME,E01,Hackathon,2026-04-17,16:14:33
+403,Johnny Thomas,IT,E03,Seminar,2026-04-12,02:47:51
+227,Lori Rodgers,ECE,E04,Tech Talk,2026-04-11,01:16:06
+202,Dawn Snow,ECE,E01,Hackathon,2026-04-18,12:28:08
+650,Jessica Blanchard,ME,E02,Workshop,2026-04-12,15:59:09
+575,Ashley Montoya,Civil,E03,Seminar,2026-04-18,22:33:33
+824,Dana Fisher,ME,E01,Hackathon,2026-04-14,06:15:47
+342,Lindsay Contreras,CS,E04,Tech Talk,2026-04-19,18:31:14
+915,Natasha Vazquez,ME,E02,Workshop,2026-04-15,19:30:57
+895,Virginia Garner,ECE,E02,Workshop,2026-04-13,10:41:57
+153,Jill Norris,CS,E02,Workshop,2026-04-10,10:47:41
+697,Matthew Sanders,Civil,E05,Coding Contest,2026-04-11,20:33:08
+629,David Crosby,ECE,E04,Tech Talk,2026-04-14,01:42:25
+117,Shawn Sanchez,Civil,E01,Hackathon,2026-04-14,10:48:15
+771,Lori Baldwin,ECE,E02,Workshop,2026-04-10,20:03:27
+519,Benjamin Hernandez,CS,E01,Hackathon,2026-04-14,16:03:53
+791,Sandra Brown,Civil,E03,Seminar,2026-04-19,07:31:00
+573,Deborah Castillo,IT,E02,Workshop,2026-04-11,00:28:57
+409,Timothy Espinoza,CS,E03,Seminar,2026-04-15,09:39:09
+557,Julie Jones,ECE,E04,Tech Talk,2026-04-13,00:18:48
+511,Robert Benjamin,Civil,E03,Seminar,2026-04-11,05:28:00
+123,Mrs. Cynthia Park MD,Civil,E03,Seminar,2026-04-19,02:54:59
+438,Kristin Sutton,CS,E05,Coding Contest,2026-04-17,14:21:39
+863,Jennifer Hammond,Civil,E03,Seminar,2026-04-18,02:51:49
+879,Lori Moore,ME,E04,Tech Talk,2026-04-16,09:27:07
+479,Terri Rowe,IT,E01,Hackathon,2026-04-14,16:12:00
+862,Brandon Holmes,ME,E04,Tech Talk,2026-04-11,11:05:20
+791,Laura Leach,IT,E02,Workshop,2026-04-12,20:32:45
+910,Karen Morton,CS,E03,Seminar,2026-04-10,09:09:02
+708,Vanessa Hall,IT,E03,Seminar,2026-04-18,11:20:58
+458,Kellie Alexander,ECE,E05,Coding Contest,2026-04-12,07:23:48
+992,Patrick Hamilton,CS,E01,Hackathon,2026-04-19,08:31:23
+566,Andrew Fletcher,ME,E02,Workshop,2026-04-11,02:07:24
+575,Robert Lewis,ME,E01,Hackathon,2026-04-19,13:58:21
+494,Meghan Liu,ME,E04,Tech Talk,2026-04-16,10:44:28
+127,Mark Mayer,Civil,E03,Seminar,2026-04-19,23:08:56
+298,Amber Thompson,Civil,E01,Hackathon,2026-04-14,17:30:49
+761,Heather Tanner,ECE,E03,Seminar,2026-04-19,07:59:59
+131,Lisa Williams,ECE,E01,Hackathon,2026-04-19,22:56:04
+709,Elizabeth Jefferson,IT,E03,Seminar,2026-04-12,20:35:06
+158,Jill Gonzalez,CS,E04,Tech Talk,2026-04-11,10:27:08
+221,Renee Peters,IT,E02,Workshop,2026-04-17,17:12:35
+219,Richard Holloway,CS,E02,Workshop,2026-04-14,01:23:31
+155,Sarah Dean,ME,E01,Hackathon,2026-04-18,11:40:57
+259,Angela Wong,Civil,E01,Hackathon,2026-04-12,00:58:14
+840,Debra Jones,Civil,E01,Hackathon,2026-04-16,17:50:36
+192,Misty Hudson,IT,E02,Workshop,2026-04-17,00:04:45
+159,Taylor Edwards,CS,E03,Seminar,2026-04-15,07:02:35
+236,Sarah Martin,CS,E03,Seminar,2026-04-14,07:02:51
+278,Bob Armstrong,IT,E04,Tech Talk,2026-04-10,06:20:05
+236,David Johnson,CS,E04,Tech Talk,2026-04-16,03:16:48
+515,Susan Horton,IT,E05,Coding Contest,2026-04-11,20:13:17
+295,Andrea Bennett,ECE,E04,Tech Talk,2026-04-18,17:38:32
+364,Brett Vaughan,ECE,E04,Tech Talk,2026-04-17,04:46:44
+937,Jack Williams,ECE,E03,Seminar,2026-04-15,04:46:00
+401,Rebecca Garcia,ME,E02,Workshop,2026-04-19,16:07:14
+852,Morgan Gomez,IT,E01,Hackathon,2026-04-16,17:08:25
+548,Jessica Garcia,Civil,E05,Coding Contest,2026-04-16,09:39:35
+956,Cheryl Powell,Civil,E04,Tech Talk,2026-04-10,22:14:06
+867,Donna Bowen,ECE,E03,Seminar,2026-04-13,19:48:54
+491,Michael Mcintosh,ECE,E01,Hackathon,2026-04-18,13:30:07
+278,Michele Williams,CS,E05,Coding Contest,2026-04-13,01:06:53
+174,Melissa Gibson,CS,E02,Workshop,2026-04-13,12:01:14
+910,Lauren Walters,CS,E02,Workshop,2026-04-11,23:39:35
+934,Nathan Phillips,CS,E03,Seminar,2026-04-13,14:40:26
+888,Terry King,CS,E02,Workshop,2026-04-19,05:00:18
+903,Daniel Lopez,IT,E05,Coding Contest,2026-04-16,22:32:49
+884,Thomas Rodriguez,ECE,E03,Seminar,2026-04-15,03:06:00
+631,Elizabeth Rodriguez,,E04,Tech Talk,2026-04-16,05:57:42
+123,Edward Bryant,Civil,E03,Seminar,2026-04-15,09:17:55
+190,Christopher Lamb,CS,E01,Hackathon,2026-04-10,14:39:33
+352,Sean Wilson,ECE,E05,Coding Contest,2026-04-10,00:08:39
+952,Alexis Anderson,CS,E03,Seminar,2026-04-11,08:02:34
+859,Bobby Davis,Civil,E04,Tech Talk,2026-04-12,23:49:17
+119,Timothy Reyes,IT,E04,Tech Talk,2026-04-11,16:42:47
+162,Thomas Ruiz,CS,E01,Hackathon,2026-04-14,01:28:12
+481,Julie Castillo,ME,E01,Hackathon,2026-04-16,18:22:37
+795,Dan Frazier,ME,E05,Coding Contest,2026-04-19,12:32:44
+720,Jack Bullock,ME,E03,Seminar,2026-04-14,16:55:21
+845,Amanda Spencer,IT,E05,Coding Contest,2026-04-15,07:09:43
+951,Julie Carpenter,CS,E05,Coding Contest,2026-04-12,16:04:15
+789,Barbara Morgan,CS,E01,Hackathon,2026-04-17,20:42:51
+764,Mr. Robert Woodward,IT,E04,Tech Talk,2026-04-16,03:54:22
+653,John Burke,ME,E05,Coding Contest,2026-04-13,22:26:12
+811,Patricia Ortega,Civil,E02,Workshop,2026-04-17,13:27:07
+817,Nicholas Avila,ECE,E02,Workshop,2026-04-11,18:59:37
+162,Danielle Peck,ME,E04,Tech Talk,2026-04-14,22:57:41
+486,Gregory Cobb,ME,E03,Seminar,2026-04-12,19:58:37
+163,Kimberly Wood,Civil,E03,Seminar,2026-04-19,19:29:43
+784,Jason Dixon,Civil,E03,Seminar,2026-04-16,12:55:34
+312,Tyler Golden,IT,E05,Coding Contest,2026-04-12,20:47:02
+134,Elizabeth Smith,IT,E01,Hackathon,2026-04-17,20:51:43
+480,Kathryn Rodgers,IT,E02,Workshop,2026-04-14,06:49:05
+935,Gregory Rivera,Civil,E01,Hackathon,2026-04-12,08:10:19
+853,Carlos Smith,IT,E02,Workshop,2026-04-15,14:55:35
+747,John Soto,Civil,E01,Hackathon,2026-04-13,04:03:14
+657,Brittany Martinez,ECE,E01,Hackathon,2026-04-16,06:03:51
+402,Judy Rivera,ME,E03,Seminar,2026-04-19,02:17:09
+397,Robert Perkins,Civil,E02,Workshop,2026-04-18,06:05:55
+268,Amber Carr,CS,E02,Workshop,2026-04-14,00:47:46
+810,Jonathan Greene,IT,E02,Workshop,2026-04-17,21:26:41
+873,Jennifer Sanchez,CS,E04,Tech Talk,2026-04-14,12:00:11
+943,David Clark,ECE,E02,Workshop,2026-04-14,22:55:31
+847,Matthew Cole,ECE,E02,Workshop,2026-04-16,12:34:45
+974,Jennifer Figueroa,IT,E01,Hackathon,2026-04-15,05:04:59
+219,Ashley Erickson,IT,E05,Coding Contest,2026-04-18,14:49:02
+537,Kimberly Gilmore,ME,E03,Seminar,2026-04-15,06:27:16
+865,Jacqueline Russell,ECE,E02,Workshop,2026-04-16,07:17:43
+744,Richard Frank,CS,E05,Coding Contest,2026-04-10,12:35:35
+115,Brittany Jensen,ECE,E05,Coding Contest,2026-04-12,05:40:27
+788,Michael Higgins,IT,E05,Coding Contest,2026-04-15,11:07:27
+327,Cole Coffey,Civil,E03,Seminar,2026-04-13,00:05:26
+987,David Bates,IT,E01,Hackathon,2026-04-14,09:39:31
+462,Michael Hayes,IT,E03,Seminar,2026-04-11,17:12:29
+487,Julie Barnett,IT,E03,Seminar,2026-04-14,11:05:00
+913,Isaac Lewis,CS,E04,Tech Talk,2026-04-16,20:25:25
+932,Travis Weber,ME,E02,Workshop,2026-04-12,16:31:47
+944,David Charles,ME,E05,Coding Contest,2026-04-12,00:02:45
+121,Amanda Key,ECE,E02,Workshop,2026-04-17,02:27:20
+306,Ruth Maldonado,IT,E03,Seminar,2026-04-11,23:41:32
+307,Michael Walker,IT,E02,Workshop,2026-04-17,02:52:00
+755,Margaret Garza,CS,E05,Coding Contest,2026-04-13,10:10:38
+927,James Franco,CS,E01,Hackathon,2026-04-11,06:24:22
+787,Christopher Rice,IT,E03,Seminar,2026-04-12,23:58:32
+801,Sean Nelson,Civil,E01,Hackathon,2026-04-11,19:29:16
+164,Chelsea Wu,ECE,E05,Coding Contest,2026-04-11,20:18:04
+728,Terry Rodriguez,IT,E03,Seminar,2026-04-17,19:29:30
+290,Mr. Adam Monroe,CS,E01,Hackathon,2026-04-12,07:01:23
+611,Ashley Brown,ECE,E03,Seminar,2026-04-11,13:34:05
+626,Michael Floyd,CS,E05,Coding Contest,2026-04-19,01:02:59
+418,Cody Baker,IT,E05,Coding Contest,2026-04-15,03:04:55
+804,Roy Delacruz,ME,E04,Tech Talk,2026-04-15,08:06:36
+289,Lisa Thompson,Civil,E01,Hackathon,2026-04-12,17:51:52
+951,Nathaniel Diaz,CS,E04,Tech Talk,2026-04-12,03:00:40
+184,Dustin Jones,CS,E02,Workshop,2026-04-13,12:04:24
+742,Emily Chen,CS,E02,Workshop,2026-04-16,13:50:11
+888,Michelle Leonard,ME,E05,Coding Contest,2026-04-11,17:39:00
+980,Diana Miller,ECE,E05,Coding Contest,2026-04-12,20:08:46
+410,Benjamin Powell,ECE,E05,Coding Contest,2026-04-18,06:32:43
+555,Ryan Jackson,ME,E05,Coding Contest,2026-04-18,20:08:14
+961,Patrick Arnold,ME,E03,Seminar,2026-04-12,23:51:16
+389,Bryan Nguyen,ECE,E02,Workshop,2026-04-14,06:36:35
+279,Kenneth Stephens,Civil,E04,Tech Talk,2026-04-18,06:50:41
